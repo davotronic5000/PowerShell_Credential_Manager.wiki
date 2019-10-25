@@ -143,7 +143,7 @@ New-StoredCredential [-Target &lt;String&gt;] [-Comment &lt;String&gt;] [-Type &
 	</tbody>
 </table>
 <h3><strong>-Persist</strong> <em style="font-weight: 100;">&lt;Cred_Persist&gt;</em></h3>
-<p style="margin-left: 40px; text-align: left;">sets the persistence settings of the credential, possible values are [SESSION, LOCAL_MACHINE, ENTERPRISE]</p>
+<p style="margin-left: 40px; text-align: left;">sets the persistence settings of the credential, possible values are [SESSION, LOCALMACHINE, ENTERPRISE]</p>
 <table border="1" style="margin-left: 40px;">
 	<tbody>
 		<tr>
